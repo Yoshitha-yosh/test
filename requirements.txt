@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+streamlit
+opencv-python
+ultralytics
+requests
+numpy
